@@ -1,16 +1,16 @@
-## Hi there 👋
+  # Hi, I'm Matias 👋
 
-<!--
-**mzanan/mzanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Full-stack developer building and shipping side projects end to end, from product to deploy.
 
-Here are some ideas to get you started:
+  - **Stack:** Next.js, React, TypeScript, Tailwind, Drizzle/Turso, Postgres
+  - **Focus:** SaaS products, sales funnels, AI-assisted tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ## Projects
+
+  - [itsmatias.com](https://itsmatias.com): portfolio + self-deploy site templates (checkout to live repo)
+  - [money.itsmatias.com](https://money.itsmatias.com): personal finance tracker (PWA)
+  - [links.itsmatias.com](https://links.itsmatias.com): link-in-bio SaaS
+
+  ## Contact
+
+  [hello@itsmatias.com](mailto:hello@itsmatias.com) · [itsmatias.com](https://itsmatias.com)
